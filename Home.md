@@ -1,4 +1,10 @@
-Welcome to the the-startup-fdnd-partners wiki!
+Welcome to the the-startup-fdnd-partners wiki! 
+
+Code consistency ( ipv een beautifier gewoon gelijk handmatig te doen) indenting van code code op een lijn
+
+reducing markup
+
+tussen high level section een enter te zetten alles selecteren shift tab
 
 ## User Story 
 
