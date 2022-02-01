@@ -1,10 +1,19 @@
 Welcome to the the-startup-fdnd-partners wiki! 
 
+Bij de wiki documunteer ik mijn persoonlijke doel met dit project.
+Dit was dus : Clean Code. 
+
+## Clean Code 
+
+•Is goed leesbaar
+•Oplossingen zijn elegant•Gemaakt met duidelijke intentie•Gemakkelijk uitbreidbaarvoor anderen
+•Goed verzorgd•Uitvoerig getest
 Code consistency ( ipv een beautifier gewoon gelijk handmatig te doen) indenting van code code op een lijn
 
-reducing markup
 
-tussen high level section een enter te zetten alles selecteren shift tab
+Om samen te vatten: 
+
+Reducing HTML markup(opmaak).
 
 ## User Story 
 
